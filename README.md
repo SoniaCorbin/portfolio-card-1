@@ -49,5 +49,5 @@ docker push nocturne75/portfolio-card
 
 # Liens de remise
 
-Dépôt GitHub : https://github.com/SoniaCorbin/portfolio-card
-Image Docker Hub : https://hub.docker.com/r/nocturne75/portfolio-card
+Dépôt GitHub : https://github.com/SoniaCorbin/portfolio-card-1:1.0
+Image Docker Hub : https://hub.docker.com/r/nocturne75/portfolio-card-1:1.0
